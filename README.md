@@ -1,0 +1,1 @@
+Gerador de paletas de cores, criado com apoio de IA.

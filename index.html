@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Paleta de Cores — Peças Publicitárias</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="workspace">
+
+    <!-- ── Artes ── -->
+    <div class="arts-row">
+
+      <!-- Layout 1: Classic -->
+      <div class="art-card" data-layout="classic">
+        <header class="art-header">
+          <p class="art-tagline">Novidade imperdível</p>
+          <h1 class="art-title">Transforme o seu verão</h1>
+        </header>
+        <div class="art-image-area">
+          <span class="art-image-placeholder">Imagem</span>
+        </div>
+        <section class="art-body">
+          <p class="art-text">Descubra produtos exclusivos pensados para você. Qualidade e estilo em cada detalhe.</p>
+          <button class="art-cta">Saiba mais</button>
+        </section>
+        <footer class="art-footer">
+          <span class="art-brand">marca.com.br</span>
+        </footer>
+      </div>
+
+      <!-- Layout 2: Hero -->
+      <div class="art-card" data-layout="hero">
+        <div class="hero-image-area">
+          <div class="hero-overlay">
+            <p class="art-tagline">Novidade imperdível</p>
+            <h1 class="art-title">Transforme o seu verão</h1>
+          </div>
+          <span class="art-image-placeholder">Imagem</span>
+        </div>
+        <section class="art-body">
+          <p class="art-text">Descubra produtos exclusivos pensados para você. Qualidade e estilo em cada detalhe.</p>
+          <button class="art-cta">Saiba mais</button>
+        </section>
+        <footer class="art-footer">
+          <span class="art-brand">marca.com.br</span>
+        </footer>
+      </div>
+
+      <!-- Layout 3: Split -->
+      <div class="art-card" data-layout="split">
+        <div class="split-top">
+          <p class="art-tagline">Novidade imperdível</p>
+          <h1 class="art-title">Transforme o seu verão</h1>
+          <div class="split-image-area">
+            <span class="art-image-placeholder">Imagem</span>
+          </div>
+        </div>
+        <div class="split-bottom">
+          <p class="art-text">Descubra produtos exclusivos pensados para você. Qualidade e estilo em cada detalhe.</p>
+          <button class="art-cta">Saiba mais</button>
+          <footer class="art-footer">
+            <span class="art-brand">marca.com.br</span>
+          </footer>
+        </div>
+      </div>
+
+      <!-- Layout 4: Minimal -->
+      <div class="art-card" data-layout="minimal">
+        <div class="minimal-top">
+          <p class="art-tagline">Novidade imperdível</p>
+        </div>
+        <div class="minimal-center">
+          <h1 class="art-title">Transforme o seu verão</h1>
+          <p class="art-text">Descubra produtos exclusivos pensados para você. Qualidade e estilo em cada detalhe.</p>
+          <button class="art-cta">Saiba mais</button>
+        </div>
+        <footer class="art-footer">
+          <span class="art-brand">marca.com.br</span>
+        </footer>
+      </div>
+
+    </div>
+
+    <!-- ── Painel ── -->
+    <aside class="panel">
+
+      <div class="panel-section">
+        <span class="panel-label">Cor base</span>
+        <div class="color-picker-wrap">
+          <input type="color" id="base-color" value="#e67e22" />
+          <span class="color-hex" id="color-hex">#e67e22</span>
+        </div>
+      </div>
+
+      <div class="panel-section">
+        <span class="panel-label">Esquema</span>
+        <div class="scheme-selector">
+          <button class="scheme-btn active" data-scheme="mono">Mono</button>
+          <button class="scheme-btn" data-scheme="complementar">Complementar</button>
+          <button class="scheme-btn" data-scheme="analogo">Análogo</button>
+          <button class="scheme-btn" data-scheme="triadico">Triádico</button>
+        </div>
+      </div>
+
+      <div class="panel-section">
+        <span class="panel-label">Paleta gerada</span>
+        <div class="swatches" id="swatches"></div>
+      </div>
+
+      <div class="panel-section">
+        <button class="export-btn" id="export-btn">Exportar JSON</button>
+      </div>
+
+    </aside>
+
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
